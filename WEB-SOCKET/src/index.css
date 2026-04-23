@@ -1,0 +1,14 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Full screen background */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #121212);
+  color: white;
+}
